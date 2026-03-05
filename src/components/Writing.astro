@@ -1,0 +1,32 @@
+---
+import { writing } from '../data/site-data';
+---
+
+<div class="section-divider"></div>
+<section id="writing" class="section">
+  <h2 class="section-title">Writing</h2>
+  <p class="leading-relaxed text-secondary">
+    {writing.description}
+  </p>
+
+  <ul class="mt-5 space-y-2.5">
+    {writing.topics.map((topic) => (
+      <li class="fade-in flex items-start gap-3 text-sm">
+        <span class="mt-2 h-1.5 w-1.5 rounded-full shrink-0" style={`background: var(--color-border);`}></span>
+        <span class="text-primary">{topic}</span>
+      </li>
+    ))}
+  </ul>
+
+  <a
+    href={writing.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-secondary"
+  >
+    Read on Substack
+    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+    </svg>
+  </a>
+</section>

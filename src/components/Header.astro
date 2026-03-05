@@ -1,0 +1,16 @@
+---
+import ThemeToggle from './ThemeToggle.astro';
+---
+
+<header class="fixed top-0 z-50 w-full" style={`background: var(--color-bg); border-bottom: 1px solid var(--color-border);`}>
+  <div class="mx-auto flex max-w-2xl items-center justify-between px-6 py-4 sm:px-8">
+    <a href={`${import.meta.env.BASE_URL}`} class="text-sm font-semibold tracking-tight text-primary">
+      Tri Luu
+    </a>
+    <nav class="flex items-center gap-5">
+      <a href="#projects" class="hidden text-sm text-secondary transition-colors hover:text-primary sm:block">Projects</a>
+      <a href="#writing" class="hidden text-sm text-secondary transition-colors hover:text-primary sm:block">Writing</a>
+      <ThemeToggle />
+    </nav>
+  </div>
+</header>

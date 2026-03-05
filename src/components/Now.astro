@@ -1,0 +1,16 @@
+---
+import { now } from '../data/site-data';
+---
+
+<div class="section-divider"></div>
+<section id="now" class="section">
+  <h2 class="section-title">Now</h2>
+  <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+    {now.map((item) => (
+      <div class="fade-in flex items-start gap-3 rounded-lg p-3.5" style={`background: var(--color-card);`}>
+        <span class="mt-2 h-1.5 w-1.5 rounded-full shrink-0" style="background: var(--color-border);"></span>
+        <p class="text-sm leading-relaxed text-secondary">{item}</p>
+      </div>
+    ))}
+  </div>
+</section>

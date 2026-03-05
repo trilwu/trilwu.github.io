@@ -1,0 +1,13 @@
+---
+import { interests } from '../data/site-data';
+---
+
+<div class="section-divider"></div>
+<section class="section">
+  <h2 class="section-title">Interests</h2>
+  <div class="flex flex-wrap gap-2">
+    {interests.map((interest) => (
+      <span class="badge">{interest}</span>
+    ))}
+  </div>
+</section>

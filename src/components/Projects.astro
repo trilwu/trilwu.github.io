@@ -1,0 +1,27 @@
+---
+import { projects } from '../data/site-data';
+import ProjectCard from './ProjectCard.astro';
+---
+
+<div class="section-divider"></div>
+<section id="projects" class="section">
+  <h2 class="section-title">Recent Projects</h2>
+  <div class="space-y-3">
+    {projects.map((project) => (
+      <ProjectCard
+        title={project.title}
+        description={project.description}
+        url={project.url}
+        tags={project.tags}
+      />
+    ))}
+  </div>
+  <a
+    href="https://github.com/trilwu"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mt-6 inline-block text-sm text-muted transition-colors hover:text-secondary"
+  >
+    View all on GitHub →
+  </a>
+</section>

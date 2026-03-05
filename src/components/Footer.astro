@@ -1,0 +1,22 @@
+---
+import { socialLinks } from '../data/site-data';
+---
+
+<div class="section-divider"></div>
+<footer class="mx-auto max-w-2xl px-6 py-10 sm:px-8">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center gap-5">
+      {socialLinks.map((link) => (
+        <a
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-sm text-muted transition-colors hover:text-secondary"
+        >
+          {link.label}
+        </a>
+      ))}
+    </div>
+    <span class="text-xs text-muted">&copy; {new Date().getFullYear()}</span>
+  </div>
+</footer>

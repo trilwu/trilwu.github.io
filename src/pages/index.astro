@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Now from '../components/Now.astro';
+import About from '../components/About.astro';
+import Projects from '../components/Projects.astro';
+import Writing from '../components/Writing.astro';
+import { siteConfig } from '../data/site-data';
+---
+
+<BaseLayout title={`${siteConfig.name} — ${siteConfig.role}`} description={siteConfig.description}>
+  <Hero />
+  <Now />
+  <Projects />
+  <Writing />
+  <About />
+</BaseLayout>
